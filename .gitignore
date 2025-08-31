@@ -1,0 +1,5 @@
+# Ignore Visual Studio cache/temporary files
+.vs/
+bin/
+obj/
+debug.log
